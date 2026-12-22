@@ -1,11 +1,11 @@
 {
-  "version": "0.6.10",
-  "notes": "Окошко с эквалайзером и подсказками всегда поверх других окон",
-  "pub_date": "2026-12-22T09:07:03Z",
+  "version": "0.6.11",
+  "notes": "Окошко записи больше не гаснет раньше времени",
+  "pub_date": "2026-12-22T16:36:14Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMVVPcXZxWHNDRlBiNTZLWFE2ekRrdjlUODNYbXpXUm53MjhwZjJtWXFrOCtHSFZPQ0Q4Ui9wMWZtOFlMTk8ydXpwdFpCQ2pORVNERExQY1NzUmdUanpCYmNFMEMwTXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTMwMzc1CWZpbGU6RWNob0Zsb3dfMC42LjEwX3g2NC1zZXR1cC5leGUKOVBoL0JmemhIQmh6UnJ2UUVhNWdBTWNyL1Vid2phYVVYaVRlYjRNcUxldEhuSFdMenFkbE4zM0ZINFVsUkxHYmR2T2hFS0liRmZKSzZySnFSM0pqREE9PQo=",
-      "url": "https://github.com/Cap-Develops/echoflow-releases/releases/download/v0.6.10/EchoFlow_0.6.10_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMVVPcXZxWHNDRkxEdyt0YTFPUktVdm9TcjNtRmk1U3FsR05JTVpMR1BNQnVWOVhpWHNRd1NyOXUrQkYwT3BaVzJGQnFZbXVpN1JNUzRNcmNNUktvY3JkYVJIeWdtS3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU2NzcwCWZpbGU6RWNob0Zsb3dfMC42LjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMTEKd08xMy9aZGlHMERhQnhxcWt4MGxhemlhcjYzU25FendMTGtJMTNHWlF5dVQwaDBwazI4MHh4cGhHNFR6bFIySE4rMzhFUXgwQVk5ajZjNnh0aDVaQ0E9PQo=",
+      "url": "https://github.com/Cap-Develops/echoflow-releases/releases/download/v0.6.11/EchoFlow_0.6.11_x64-setup.exe"
     }
   }
 }
