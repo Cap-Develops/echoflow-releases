@@ -1,11 +1,11 @@
 {
-  "version": "0.6.11",
-  "notes": "Окошко записи больше не гаснет раньше времени",
-  "pub_date": "2026-12-22T16:36:14Z",
+  "version": "0.6.12",
+  "notes": "Ctrl+V после диктовки вставляет её целиком, годы и номера законов пишутся цифрами, Alt+Shift+Z вставляет последнюю диктовку ещё раз",
+  "pub_date": "2026-12-24T15:27:55Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMVVPcXZxWHNDRkxEdyt0YTFPUktVdm9TcjNtRmk1U3FsR05JTVpMR1BNQnVWOVhpWHNRd1NyOXUrQkYwT3BaVzJGQnFZbXVpN1JNUzRNcmNNUktvY3JkYVJIeWdtS3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU2NzcwCWZpbGU6RWNob0Zsb3dfMC42LjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMTEKd08xMy9aZGlHMERhQnhxcWt4MGxhemlhcjYzU25FendMTGtJMTNHWlF5dVQwaDBwazI4MHh4cGhHNFR6bFIySE4rMzhFUXgwQVk5ajZjNnh0aDVaQ0E9PQo=",
-      "url": "https://github.com/Cap-Develops/echoflow-releases/releases/download/v0.6.11/EchoFlow_0.6.11_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMVVPcXZxWHNDRkJlVkVhbm4yNHdsQVI1am1qeGpnTDhPbG1obkVzZVRvd0ZvZEpEcmR2YjBBN1dXTmtDNjhHcDVIdjdNM21FbXloSW11dDNTUHhYVCszL25BVW9ySWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTI1OTcyCWZpbGU6RWNob0Zsb3dfMC42LjEyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMTIKM2sraVF2MVBGeXdDL1RSUDJ3Q3cyemZrVkg0blNJc1p3V0xRYktxRkRVVUlxNGFiK3ZZcDZ4b0tFYm50UExGZzh1SUd4alRWRHRmWlh6by9EbmFEQ1E9PQo=",
+      "url": "https://github.com/Cap-Develops/echoflow-releases/releases/download/v0.6.12/EchoFlow_0.6.12_x64-setup.exe"
     }
   }
 }
